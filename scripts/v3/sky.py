@@ -15,6 +15,9 @@ KEEP = ('Reference 1 is this exact frame. Reproduce it EXACTLY: the same camera,
         'visor, suit, harness and backpack, pixel for pixel, the same rocky ground. Change ONLY the sky and the planet in '
         'the background as described: ')
 SKY = {
+    '5B': 'NO planet anywhere in the sky: the planet is now outside the frame. Only deep black space with sparse small stars above a dark grey rocky lunar horizon, NO moon, NO glow, NO nebula. The astronaut is unchanged.',
+    '6A': 'NO planet anywhere in the sky: the planet is now outside the frame. Only deep black space with sparse small stars above a dark grey rocky lunar horizon, NO moon, NO glow, NO nebula. The astronaut is unchanged.',
+    '6E': 'NO planet anywhere in the sky: the planet is now outside the frame. Only deep black space with sparse small stars above a dark grey rocky lunar horizon, NO moon, NO glow, NO nebula. The astronaut is unchanged.',
     '3': 'the planet keeps exactly the same position, size, limb, clouds and city lights on its left half, and on its RIGHT '
          'half, behind and to the right of the astronaut, there is ONE large WHITE SPIRAL HURRICANE with a clear eye, '
          'exactly like in reference 2. The small moon stays exactly where it is.',
@@ -25,17 +28,6 @@ SKY = {
          'behind the helmet: the dark night side of the planet with many warm amber city lights and a few soft clouds, '
          'under the thin glowing blue limb that curves down toward the right edge. NO hurricane, NO white spiral storm, '
          'NO moon anywhere. Black starry sky on the left and above.',
-    '5B': 'keep the planet edge on the right EXACTLY as it is (thin curved glowing blue limb, dark night side with a few '
-          'warm amber city lights). The rest of the sky is deep black with only sparse small stars: NO nebula, NO mottled '
-          'texture, NO dust clouds, NO milky way. NO moon.',
-    '6A': 'only the very LEFT edge of the planet is visible at the far right edge of the frame: a thin curved glowing blue '
-          'limb with a sliver of dark night side and two or three warm amber city lights. NO hurricane, NO white spiral '
-          'storm, NO moon. The rest of the sky is black with sparse stars.',
-    '6E': 'the planet enters from the LEFT side of the frame, low, and the part we see is its DAY-LIT cloudy side: bright '
-          'blue ocean covered with WHITE swirling clouds and the large WHITE SPIRAL HURRICANE with its eye clearly '
-          'visible near the left edge, under a glowing blue limb. This part of the planet is daylight: absolutely NO '
-          'amber lights, NO orange, NO city lights, NO dark night side anywhere. The small grey moon hangs in the black sky '
-          'ABOVE the hurricane, upper left, one single moon. Black starry sky elsewhere.',
 }
 STYLE = ' One single photorealistic frame, large-format 65mm, NASA photography realism, deep blacks, no text.'
 

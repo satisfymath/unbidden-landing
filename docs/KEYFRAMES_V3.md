@@ -56,3 +56,21 @@ Originales de cada corrección en `rejected/`.
 
 ## Orejeras del casco en 2, 3 y 6F (2026-11-03)
 FLUX no conseguía quitar las piezas laterales que sobresalían del casco visto desde atrás (las redibujaba). Solución: el astronauta del 6F se limpió con una edición acotada (semilla 2), y luego se trasplantó a 3 y 2: fondo limpio generado por FLUX sólo detrás del astronauta viejo, el astronauta de 6F alineado por los pies (escalado ×0.405 en el 2) y con la luz igualada al original. En el 3 además se recuperó el huracán a la derecha del planeta (`sky.py` con 6F como referencia de posición). Los tres cuerpos completos (2, 3, 6F) son ahora el mismo astronauta píxel a píxel.
+
+## Pase de órbita y reflejo (2026-11-03, tarde)
+Diagnóstico de David: "la cámara no orbita, el astronauta se mueve y el planeta se achica". Medido con ajuste de círculo al limbo:
+radios 2:1310 · 3:1183 · 4:1281 · 5:977 · 6F:1304 · 7:1074 (7→8 es el alejamiento cósmico diseñado).
+- **Tamaño constante R = 1300 px** (`scripts/v3/planet_scale.py`): 3 escalado sobre el casco con warp que vuelve a identidad
+  junto al cuerpo (sin tocar el limbo); 4 = el planeta del 3 trasladado (-73, +140) → el huracán y las luces continúan, la
+  cámara "inclina hacia arriba"; 5 escalado ×1.33 sobre la esquina superior derecha. Suelo por salto de profundidad
+  (Depth Anything V2 Small, local) + contornos a mano donde el salto es débil. Luna del 4 movida con el mismo offset
+  (`moon.py <id> place …`).
+- **5B, 6A, 6E sin planeta ni luna** (el planeta queda fuera de cuadro durante la órbita y reentra por la izquierda en 6F):
+  `scripts/v3/starsky.py` sobre las versiones aprobadas previas (suelo original intacto; estrellas procedurales con el tono
+  y densidad del 5). 6E: halo de sol con núcleo oscuro junto al visor eliminado.
+- **Reflejo del visor en espejo real** (`scripts/v3/mirror_visor.py`, 6B 6C 6D): FLUX había copiado la vista trasera; visto de
+  frente el visor es un espejo → huracán a la izquierda del espectador, luces a la derecha. Cada fila del vidrio se refleja
+  entre sus propios bordes (contornos trazados a mano), el brillo del sol queda en su sitio.
+- Clips archivados en `production/v3/rejected-clips/` (5-5B, 5B-6A, 3-4): generados con la geometría anterior.
+- Trampa encontrada: `rejected/6D-unmirrored.png` era un archivo viejo; los scripts nuevos usan nombres de respaldo propios
+  (`-pre-mirror`, `-pre-starsky`, `-pre-scale`, `-pre-moonplace`) y nunca reutilizan respaldos ajenos.
