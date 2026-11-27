@@ -6,7 +6,7 @@
  */
 
 /** Where "Conversemos" writes to. Empty: the page shows that it is pending (fill in before publishing). */
-export const CONTACT_EMAIL = ''
+export const CONTACT_EMAIL = 'contacto@unbidden.cl'
 
 export const HERO = {
   eyebrow: 'Unbidden Mina · para faenas mineras',
