@@ -12,6 +12,7 @@ export function Footer() {
           <li><a href={LINKS.evidence} rel="noopener">Evidence</a></li>
           <li><a href={LINKS.install} rel="noopener">Install</a></li>
           <li><a href={LINKS.license} rel="noopener">License</a></li>
+          <li><a href="/mina/" lang="es">Unbidden Mina</a></li>
         </ul>
         <p className="footer__credit">{FOOTER.credit}</p>
       </div>

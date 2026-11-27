@@ -34,6 +34,8 @@ src/film/            timeline.ts (puro), FilmEngine.ts (scrub), Film.tsx (hero +
 src/content/         film.ts (timeline, beats, focal points) · product.ts (copy con fuentes del repo)
 src/sections/        Nav · Intelligence · Evidence · Invitation · Footer
 docs/                DISCOVERY · CREATIVE_ARCHITECTURE · PIPELINE · CLIP_STATUS · QA
+mina/index.html      unbidden.cl/mina: Unbidden Mina, el producto para minería (en español)
+src/mina/            esa página; content.ts tiene el texto, los IDs de YouTube y el correo de contacto
 ```
 
 ## Licencias y créditos
