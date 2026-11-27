@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useReveal } from '../hooks/useReveal'
+import { MinaLive } from './MinaLive'
 import { CONTACT_EMAIL, EXAMS, FINDS, HERO, LAB_NOTE, PILOT, STEPS, SYSTEMS, TRUST, VIDEOS } from './content'
 import './mina.css'
 
@@ -62,7 +63,10 @@ export function MinaPage() {
       <Nav />
       <main>
         <header id="inicio" className="mhero">
-          <div className="mhero__art" aria-hidden="true"><img src="/media/mina/mina-3d.jpg" alt="" width={1300} height={900} /></div>
+          <div className="mhero__art" aria-hidden="true">
+            <MinaLive fallback="/media/mina/mina-3d.jpg" />
+            <p className="mhero__legend mono"><i className="dot dot--amber" />cargado <i className="dot" />vacío · una hora de la flota, faena de laboratorio</p>
+          </div>
           <div className="container mhero__body">
             <p className="eyebrow reveal">{HERO.eyebrow}</p>
             <h1 className="mhero__title reveal" data-delay="1">{HERO.title[0]}<br /><span>{HERO.title[1]}</span></h1>
