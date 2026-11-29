@@ -201,10 +201,11 @@ export function Flow({ systems }: { systems: string[] }) {
           <text x={W - 158} y={oy(i) + 5} className="ch-val flow__res">{o}</text>
         </g>
       ))}
-      <g className="flow__core" transform={`translate(${cx},${cy})`}>
-        <circle r={44} className="flow__halo" />
-        <path d="M 21.8 -22.7 A 30 30 0 1 1 17.7 -27.4" fill="none" stroke="currentColor" strokeWidth={3.4} strokeLinecap="round" transform="rotate(8)" />
-        <circle cx={21} cy={-31} r={4.6} className="flow__moon" />
+      <circle cx={cx} cy={cy} r={44} className="flow__halo" />
+      {/* the official mark (src/ui/Logo.tsx), its ring centred on the halo (the arc's centre is 42.2, 47.8); Unbidden's dot is white */}
+      <g className="flow__core" transform={`translate(${cx - 42.2 * 0.8},${cy - 47.8 * 0.8}) scale(0.8)`}>
+        <path d="M 71.8 27.3 A 36 36 0 1 1 66.9 21.6" fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round" />
+        <circle cx={75} cy={16.7} r={4.8} fill="currentColor" />
       </g>
       <text x={cx} y={cy + 70} textAnchor="middle" className="ch-label">solo lectura</text>
     </svg>

@@ -191,12 +191,11 @@
 .flow__res { font-size: 15px; }
 .flow__core { color: var(--ink); }
 .flow__halo { fill: #000; stroke: rgba(245,183,0,.35); stroke-width: 1; }
-.flow__moon { fill: var(--accent); }
 .flow .flow__in, .flow .flow__out { opacity: 0; transition: opacity 700ms var(--ease) calc(var(--i) * 80ms); }
 .is-in .flow__in, .is-in .flow__out { opacity: 1; animation: flow-dash 1.6s linear infinite; }
 .is-in .flow__halo { animation: flow-pulse 3.2s var(--ease) infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes flow-dash { to { stroke-dashoffset: -22; } }
-@keyframes flow-pulse { 50% { stroke: rgba(245,183,0,.8); transform: scale(1.06); } }
+@keyframes flow-pulse { 50% { stroke: rgba(245,183,0,.85); } }
 
 .mtable td { position: relative; }
 .meter { display: block; height: 3px; margin: 8px 0 0 auto; width: 48px; border-radius: 2px; background: rgba(255,255,255,.07); overflow: hidden; }

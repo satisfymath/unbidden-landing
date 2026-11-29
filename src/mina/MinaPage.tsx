@@ -24,8 +24,8 @@ const n = (id: string) => String(SECTIONS.findIndex((s) => s.id === id) + 1).pad
 function Mark({ size = 22 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true">
-      <path d="M 71.8 27.3 A 36 36 0 1 1 66.9 21.6" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" />
-      <circle cx="75" cy="16.7" r="8" fill="var(--accent)" />
+      <path d="M 71.8 27.3 A 36 36 0 1 1 66.9 21.6" fill="none" stroke="currentColor" strokeWidth="3.6" strokeLinecap="round" />
+      <circle cx="75" cy="16.7" r="5.2" fill="currentColor" />
     </svg>
   )
 }
