@@ -1,0 +1,645 @@
+{
+ "fuente": "satisfymath/unbidden-mina demo/video-valor/records · faena de laboratorio",
+ "resumen": {
+  "sistemas": 11,
+  "minutos_primer_informe": 3.3,
+  "instrumentos": 3301,
+  "usd_mes_encontrado": 10140638,
+  "usd_mes_comprobado": 1741583,
+  "camiones": 29,
+  "camiones_con_problema": 9
+ },
+ "dias": [
+  "04-11",
+  "05-11",
+  "06-11",
+  "07-11",
+  "08-11",
+  "09-11",
+  "10-11",
+  "11-11",
+  "12-11",
+  "13-11",
+  "14-11",
+  "15-11",
+  "16-11",
+  "17-11",
+  "18-11",
+  "19-11"
+ ],
+ "molino": {
+  "tph": [
+   1541,
+   1526,
+   1537,
+   1528,
+   1481,
+   1524,
+   1489,
+   1432,
+   1398,
+   1398,
+   1366,
+   1332,
+   1313,
+   1299,
+   1290,
+   1282
+  ],
+  "kwh_t": [
+   9.1,
+   9.18,
+   9.15,
+   9.22,
+   9.32,
+   9.32,
+   9.44,
+   9.81,
+   10.03,
+   10.16,
+   10.29,
+   10.45,
+   10.6,
+   10.8,
+   11.02,
+   11.15
+  ],
+  "desde": "11-11"
+ },
+ "colector": {
+  "dosis": [
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   28.0,
+   21.3,
+   21.3,
+   21.3,
+   21.3,
+   21.3,
+   21.3,
+   21.3
+  ],
+  "rec_lab": [
+   88.77,
+   88.51,
+   88.86,
+   88.86,
+   88.63,
+   88.82,
+   88.75,
+   88.59,
+   88.38,
+   87.95,
+   86.59,
+   86.89,
+   86.41,
+   86.92,
+   86.77,
+   88.38
+  ],
+  "desde": "13-11"
+ },
+ "libro": [
+  {
+   "label": "Mineral más duro: el molino pasa menos",
+   "usd_mes": 8538323
+  },
+  {
+   "label": "Dosis de colector baja: cobre al relave",
+   "usd_mes": 944494
+  },
+  {
+   "label": "Turno de noche con menos potencia",
+   "usd_mes": 327215
+  },
+  {
+   "label": "Espesador diluido: agua al tranque",
+   "usd_mes": 301682
+  },
+  {
+   "label": "Esperas con el motor encendido",
+   "usd_mes": 15969
+  },
+  {
+   "label": "Un camión que quema más petróleo",
+   "usd_mes": 11978
+  },
+  {
+   "label": "Chancador girando vacío",
+   "usd_mes": 977
+  }
+ ],
+ "prueba": {
+  "horas": [
+   -72.0,
+   -71.0,
+   -70.0,
+   -69.0,
+   -68.0,
+   -67.0,
+   -66.0,
+   -65.0,
+   -64.0,
+   -63.0,
+   -62.0,
+   -61.0,
+   -60.0,
+   -59.0,
+   -58.0,
+   -57.0,
+   -56.0,
+   -55.0,
+   -54.0,
+   -53.0,
+   -52.0,
+   -51.0,
+   -50.0,
+   -49.0,
+   -48.0,
+   -47.0,
+   -46.0,
+   -45.0,
+   -44.0,
+   -43.0,
+   -42.0,
+   -41.0,
+   -40.0,
+   -39.0,
+   -38.0,
+   -37.0,
+   -36.0,
+   -35.0,
+   -34.0,
+   -33.0,
+   -32.0,
+   -31.0,
+   -30.0,
+   -29.0,
+   -28.0,
+   -27.0,
+   -26.0,
+   -25.0,
+   -24.0,
+   -23.0,
+   -22.0,
+   -21.0,
+   -20.0,
+   -19.0,
+   -18.0,
+   -17.0,
+   -16.0,
+   -15.0,
+   -14.0,
+   -13.0,
+   -12.0,
+   -11.0,
+   -10.0,
+   -9.0,
+   -8.0,
+   -7.0,
+   -6.0,
+   -5.0,
+   -4.0,
+   -3.0,
+   -2.0,
+   -1.0,
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0,
+   9.0,
+   10.0,
+   11.0,
+   12.0,
+   13.0,
+   14.0,
+   15.0,
+   16.0,
+   17.0,
+   18.0,
+   19.0,
+   20.0,
+   21.0,
+   22.0,
+   23.0,
+   24.0,
+   25.0,
+   26.0,
+   27.0,
+   28.0,
+   29.0,
+   30.0,
+   31.0,
+   32.0,
+   33.0,
+   34.0,
+   35.0,
+   36.0,
+   37.0,
+   38.0,
+   39.0,
+   40.0,
+   41.0,
+   42.0,
+   43.0,
+   44.0,
+   45.0,
+   46.0,
+   47.0,
+   48.0,
+   49.0,
+   50.0,
+   51.0,
+   52.0,
+   53.0,
+   54.0,
+   55.0,
+   56.0,
+   57.0,
+   58.0,
+   59.0,
+   60.0,
+   61.0,
+   62.0,
+   63.0,
+   64.0,
+   65.0,
+   66.0,
+   67.0,
+   68.0,
+   69.0,
+   70.0,
+   71.0
+  ],
+  "con_dosis": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "muestras": [
+   [
+    -68.0,
+    86.318
+   ],
+   [
+    -64.0,
+    86.401
+   ],
+   [
+    -60.0,
+    86.98
+   ],
+   [
+    -56.0,
+    86.406
+   ],
+   [
+    -52.0,
+    86.698
+   ],
+   [
+    -48.0,
+    86.405
+   ],
+   [
+    -44.0,
+    86.848
+   ],
+   [
+    -40.0,
+    87.075
+   ],
+   [
+    -36.0,
+    86.99
+   ],
+   [
+    -32.0,
+    86.686
+   ],
+   [
+    -28.0,
+    87.042
+   ],
+   [
+    -24.0,
+    86.523
+   ],
+   [
+    -20.0,
+    86.831
+   ],
+   [
+    -16.0,
+    86.904
+   ],
+   [
+    -12.0,
+    86.576
+   ],
+   [
+    -8.0,
+    86.702
+   ],
+   [
+    -4.0,
+    86.807
+   ],
+   [
+    0.0,
+    86.725
+   ],
+   [
+    4.0,
+    88.477
+   ],
+   [
+    8.0,
+    88.282
+   ],
+   [
+    12.0,
+    88.796
+   ],
+   [
+    16.0,
+    86.929
+   ],
+   [
+    20.0,
+    86.857
+   ],
+   [
+    24.0,
+    86.216
+   ],
+   [
+    28.0,
+    86.364
+   ],
+   [
+    32.0,
+    86.442
+   ],
+   [
+    36.0,
+    86.601
+   ],
+   [
+    40.0,
+    88.417
+   ],
+   [
+    44.0,
+    88.59
+   ],
+   [
+    48.0,
+    88.384
+   ],
+   [
+    52.0,
+    88.412
+   ],
+   [
+    56.0,
+    88.371
+   ],
+   [
+    60.0,
+    88.235
+   ],
+   [
+    64.0,
+    86.731
+   ],
+   [
+    68.0,
+    86.176
+   ],
+   [
+    72.0,
+    86.475
+   ]
+  ]
+ },
+ "probadas": [
+  {
+   "label": "Turno de noche a plena potencia",
+   "unidad": "t/día más",
+   "valor": 503,
+   "ic": [
+    440,
+    563
+   ],
+   "esperado": 382,
+   "usd_mes": 708920
+  },
+  {
+   "label": "Colector a su dosis",
+   "unidad": "puntos de recuperación",
+   "valor": 1.8,
+   "ic": [
+    1.65,
+    2.0
+   ],
+   "esperado": 1.76,
+   "usd_mes": 867056
+  },
+  {
+   "label": "Floculante a su dosis",
+   "unidad": "m³/h menos de agua fresca",
+   "valor": 77,
+   "ic": [
+    74,
+    79
+   ],
+   "esperado": null,
+   "usd_mes": 165607
+  }
+ ],
+ "flota": {
+  "ciclos": 385,
+  "toneladas": 138679,
+  "por_camion": {
+   "CAM-04": 158,
+   "CAM-06": 112,
+   "CAM-26": 115
+  }
+ },
+ "botadero": {
+  "lejos": "Botadero 2",
+  "cerca": "Botadero 1",
+  "min_lejos": 39.27,
+  "min_cerca": 23.04,
+  "n_lejos": 602,
+  "n_cerca": 1883,
+  "ahorro": 15.88,
+  "ic": [
+   14.59,
+   17.17
+  ],
+  "horas_dia": 11.1,
+  "despues": {
+   "ahorro": 18.26,
+   "ic": [
+    15.52,
+    21.09
+   ],
+   "viajes": 472
+  },
+  "viajes": 2485
+ }
+}

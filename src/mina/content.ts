@@ -1,5 +1,6 @@
 /**
- * Copy of unbidden.cl/mina, the page of Unbidden Mina (the mining product, contracted by each mine).
+ * Copy of unbidden.cl/mina: Unbidden for mines (contracted by each mine). The product is called Unbidden here, never
+ * «Unbidden Mina» (the user's decision, 2026-11-29).
  * Sources: satisfymath/unbidden-mina — the videos' records under demo/video-*, and the seven exams in
  * docs/bench/examen-1/PROTOCOL.md ("Los siete exámenes, lado a lado"). Every number below is from those runs, on
  * laboratory mines; the page says so where it shows one.
@@ -9,10 +10,10 @@
 export const CONTACT_EMAIL = 'contacto@unbidden.cl'
 
 export const HERO = {
-  eyebrow: 'Unbidden Mina · para faenas mineras',
+  eyebrow: 'Unbidden · inteligencia para faenas mineras',
   title: ['Tu faena ya tiene los datos.', 'Nadie los está mirando juntos.'],
   lede:
-    'Unbidden Mina se conecta en modo solo lectura a los sistemas que la faena ya tiene, encuentra lo que nadie ' +
+    'Unbidden se conecta en modo solo lectura a los sistemas que la faena ya tiene, encuentra lo que nadie ' +
     'reportó, lo pone en dólares, le propone una prueba a una persona y mide qué pasó después. Corre en la faena: ' +
     'los datos no salen.',
 }
@@ -72,14 +73,14 @@ export const PILOT: { title: string; text: string }[] = [
 
 /** The videos. youtubeId empty: the card appears only while developing (the page publishes only the ones with an id). */
 export const VIDEOS: { key: string; title: string; minutes: string; lang: 'es' | 'en'; youtubeId: string }[] = [
-  { key: 'corto', title: 'Unbidden Mina en 3 minutos', minutes: '2:52', lang: 'es', youtubeId: '' },
+  { key: 'corto', title: 'Unbidden en 3 minutos', minutes: '2:52', lang: 'es', youtubeId: '' },
   { key: 'valor', title: 'El dinero que la mina no ve', minutes: '3:46', lang: 'es', youtubeId: '' },
   { key: 'flota', title: 'Lo que tu flota ya sabe', minutes: '4:50', lang: 'es', youtubeId: '' },
   { key: 'examen', title: 'Una mina que nunca vio', minutes: '2:16', lang: 'es', youtubeId: '' },
   { key: 'plan', title: '¿Se cumple el plan?', minutes: '3:48', lang: 'es', youtubeId: '' },
   { key: 'preguntar', title: '¿Y si la mina pudiera preguntar?', minutes: '4:03', lang: 'es', youtubeId: '' },
   { key: 'todo', title: 'Todo lo que la mina no ve', minutes: '11:50', lang: 'es', youtubeId: '' },
-  { key: 'corto-en', title: 'Unbidden Mina in 3 minutes', minutes: '2:45', lang: 'en', youtubeId: '' },
+  { key: 'corto-en', title: 'Unbidden in 3 minutes', minutes: '2:45', lang: 'en', youtubeId: '' },
   { key: 'valor-en', title: "The money the mine doesn't see", minutes: '3:41', lang: 'en', youtubeId: '' },
   { key: 'examen-en', title: 'A mine it had never seen', minutes: '2:11', lang: 'en', youtubeId: '' },
 ]
